@@ -1,0 +1,15 @@
+/* Keep hero image responsive but not overwhelming */
+.hero img {
+  object-fit: cover;       /* Crop nicely instead of squishing */
+  width: 100%;             /* Always stretch across the page */
+}
+
+/* Give the circular profile a subtle halo for pop */
+.profile-shadow {
+  box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.12);
+}
+
+/* Space between stacked sections when needed */
+section + section {
+  margin-top: 1rem;
+}
